@@ -1,0 +1,1 @@
+invoice_no,invoice_date,type,seller_gstin,buyer_gstin,buyer_name,place_of_supply,hsn,description,qty,gst_rate,taxable_value,igst,cgst,sgst,cess,order_id

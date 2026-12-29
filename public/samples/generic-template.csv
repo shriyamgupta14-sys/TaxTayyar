@@ -1,0 +1,4 @@
+invoice_no,invoice_date,type,seller_gstin,buyer_gstin,buyer_name,place_of_supply,hsn,description,qty,gst_rate,taxable_value,igst,cgst,sgst,cess,order_id
+WEB/26-27/0451,05-11-2026,sale,27ABCDE1234F1Z0,,,Gujarat,62114220,Cotton Kurta Set - Blue,1,5,761.9,38.1,0,0,0,W-9001
+WEB/26-27/0452,09-11-2026,sale,27ABCDE1234F1Z0,,,Maharashtra,73239390,Steel Water Bottle 1L,1,18,423.73,0,38.14,38.14,0,W-9002
+WEB/26-27/0453,21-11-2026,sale,27ABCDE1234F1Z0,29PQRST6789K1ZS,Sharma Traders,Karnataka,73239390,Steel Water Bottle 1L,10,18,4237.29,762.71,0,0,0,W-9003
